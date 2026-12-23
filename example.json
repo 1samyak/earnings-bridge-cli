@@ -1,0 +1,19 @@
+{
+  "reported_pre_tax": 1000,
+  "reported_tax": 250,
+  "reported_net": 750,
+  "adjustments": [
+    {
+      "name": "restructuring add-back",
+      "source": "synthetic footnote p.3",
+      "pre_tax_change": 100,
+      "tax_rate": 0.25
+    },
+    {
+      "name": "disposal gain removal",
+      "source": "synthetic footnote p.5",
+      "pre_tax_change": -80,
+      "tax_expense_change": -20
+    }
+  ]
+}
